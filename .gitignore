@@ -2,8 +2,9 @@
 .DS_Store
 Thumbs.db
 
-# Composer
-/vendor/
+# Composer (ALL vendor folders)
+vendor/
+**/vendor/
 
 # Environment & secrets
 .env
