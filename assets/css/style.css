@@ -1,0 +1,88 @@
+body {
+    overflow-x: hidden;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f6fa;
+}
+
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #273c75;
+    color: white;
+    padding-top: 60px;
+}
+.sidebar a {
+    display: block;
+    padding: 12px 20px;
+    color: white;
+    text-decoration: none;
+    margin-bottom: 4px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+.sidebar a:hover {
+    background-color: #40739e;
+}
+.sidebar .active {
+    background: #44bd32;
+    font-weight: bold;
+}
+
+/* Top Navbar */
+.topnav {
+    width: calc(100% - 220px);
+    height: 60px;
+    position: fixed;
+    top: 0;
+    left: 220px;
+    background-color: #40739e;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    z-index: 1000;
+    border-bottom-left-radius: 8px;
+    border-bottom-right-radius: 8px;
+}
+
+/* Main Content */
+.content {
+    margin-left: 220px;
+    padding: 20px;
+    margin-top: 60px;
+}
+
+/* KPI Cards */
+.card {
+    border-radius: 12px;
+    color: white;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.2s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card i {
+    position: absolute;
+    font-size: 3rem;
+    opacity: 0.2;
+    top: 10px;
+    right: 10px;
+}
+.card-sales { background: linear-gradient(135deg,#6a11cb,#2575fc); }
+.card-today { background: linear-gradient(135deg,#f2994a,#f2c94c); }
+.card-products { background: linear-gradient(135deg,#27ae60,#2ecc71); }
+.card-stock { background: linear-gradient(135deg,#eb5757,#ff6b6b); }
+
+/* Buttons */
+.btn {
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 10px 18px;
+}

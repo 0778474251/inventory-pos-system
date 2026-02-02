@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Composer
+/vendor/
+
+# Environment & secrets
+.env
+.env.*
+config/db.php
+
+# Logs & cache
+*.log
+cache/
+storage/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary / test files
+test_zip.php
